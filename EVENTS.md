@@ -3,7 +3,7 @@
 `runrook event` gives scripts, cron jobs and agent hooks a small local queue. It
 needs no source key and opens no network connection. On your Mac, `runrook` is
 `/Applications/RunRook.app/Contents/MacOS/runrookd` (add an alias or a link named
-`runrook` on your PATH); on a computer connected to RunRook over SSH it is the
+`runrook` on your PATH; installed with Homebrew, releases after 0.3.0 add it for you); on a computer connected to RunRook over SSH it is the
 helper, `~/.local/bin/runrook`. Call it as that computer's SSH account. The Mac reads its own queue and connected SSH helpers with
 the `events` capability, at most once every five seconds per computer. An older
 helper must be updated using its existing Update action first. Linked computers
