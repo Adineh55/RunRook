@@ -11,7 +11,7 @@
 
 ---
 
-**[Download the latest RunRook](https://github.com/Adineh55/RunRook/releases/latest)** (more at **[runrook.app](https://runrook.app)**) — open the DMG and drag RunRook to Applications. macOS 14 or later on Apple silicon. Free to use; Pro removes the limits. Updates install automatically.
+**[Download the latest RunRook](https://github.com/Adineh55/RunRook/releases/latest)** (more at **[runrook.app](https://runrook.app)**) — open the DMG and drag RunRook to Applications. macOS 14 or later on Apple silicon. Free to use; Pro removes the limits. Updates install automatically. With Homebrew: `brew install --cask adineh55/tap/runrook`.
 
 This repository holds RunRook's releases only. The app's source is private.
 
