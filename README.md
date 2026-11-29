@@ -11,9 +11,44 @@
 
 ---
 
-**[Download the latest RunRook](https://github.com/Adineh55/RunRook/releases/latest)** (more at **[runrook.app](https://runrook.app)**) — open the DMG and drag RunRook to Applications. macOS 14 or later on Apple silicon. Free to use; Pro removes the limits. Updates install automatically. With Homebrew: `brew install --cask adineh55/tap/runrook`.
+**[Download the latest RunRook](https://github.com/Adineh55/RunRook/releases/latest)** (more at **[runrook.app](https://runrook.app)**) — open the DMG and drag RunRook to Applications. macOS 14 or later on Apple silicon. Free to use; Pro removes the limits. Updates install automatically. Prefer the terminal? See [Install with Homebrew](#install-with-homebrew).
 
 This repository holds RunRook's releases only. The app's source is private.
+
+## Install with Homebrew
+
+If you manage your Mac's apps with [Homebrew](https://brew.sh), copy this into Terminal:
+
+```bash
+brew install --cask adineh55/tap/runrook
+```
+
+That installs the same signed and notarized RunRook as the DMG, into your Applications folder. It needs macOS 14 or later on Apple silicon.
+
+- **Type the whole name** (`adineh55/tap/runrook`), as above. Homebrew 6 and later won't use a third-party tap until you trust it, and installing by the full name trusts just this one app. If you ran `brew tap adineh55/tap` first, or Homebrew says the tap isn't trusted, run this once and then install again:
+
+  ```bash
+  brew trust --cask adineh55/tap/runrook
+  ```
+
+- **Check that it worked:** open RunRook from Applications, or run `runrook version` in Terminal.
+- **Updates:** RunRook updates itself, so you don't need `brew upgrade`. If you'd rather have Homebrew do it, `brew upgrade --cask --greedy runrook` does.
+- **Already installed from the DMG?** Drag RunRook to the Trash first (your data stays), then run the install command.
+- **Uninstall:** `brew uninstall --cask runrook` removes the app and the `runrook` command and keeps your sessions and settings. To remove those too, use **Settings › Remove RunRook data** in the app before you uninstall.
+- **Is it safe?** Homebrew checks the download against the SHA-256 published for that release, and the cask refuses an app that isn't signed by RunRook's Developer ID team (Horizon Path SPC). The cask is a single file in [Adineh55/homebrew-tap](https://github.com/Adineh55/homebrew-tap).
+
+### The `runrook` command
+
+Installing with Homebrew also puts a `runrook` command on your PATH (from version 0.3.1; the DMG doesn't add it):
+
+```bash
+runrook version   # which version is installed
+runrook doctor    # what RunRook finds on this Mac, with private details redacted
+```
+
+- `runrook doctor` is the one to paste into an [issue](https://github.com/Adineh55/RunRook/issues) when something isn't found.
+- `runrook event` reports a script, cron job or agent hook to RunRook: see the [events guide](EVENTS.md). <!-- feature: events -->
+- `runrook open` starts a separate local copy of RunRook in your browser. It's a developer path; for everyday use, open the app.
 
 ## What you get
 
