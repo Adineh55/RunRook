@@ -52,12 +52,12 @@ runrook doctor    # what RunRook finds on this Mac, with private details redacte
 
 ## What you get
 
-- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
+- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor and OpenCode (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
 - **"Needs you" alerts** in Notification Center and the menu bar when an agent waits for you.
 - **Answer and follow up:** pick an answer to an agent's question, send a follow-up, or continue a closed Claude Code or Codex session inside RunRook, with Allow and Deny for its permission prompts. Only you can reply.
 - **Your other computers:** add a Mac, Linux or Windows computer with one setup command and a matching code. Add a Linux server over SSH with the setup you already use: RunRook shows its fingerprint to compare, keeps its helper up to date and finds agents in containers under your account. <!-- feature: server-history -->
 - **Server history, even while your Mac sleeps:** tick **Kept here** to copy a server's Claude Code and Codex history to your Mac, encrypted. Watch mode saves what its agents do, sealed with your Mac's key, until your Mac collects it. <!-- feature: watch -->
-- **Search and carry over context:** ⌘K searches kept history, **Copy context** makes a summary to paste into another chat or agent, and **Settings › Agents** lets Claude, Codex, Cursor and LM Studio search your past sessions themselves, read-only (Pro).
+- **Search and carry over context:** ⌘K searches kept history, **Copy context** makes a summary to paste into another chat or agent, and **Settings › Agents** lets Claude, Codex, Cursor, LM Studio and other apps you connect, such as Antigravity CLI, search your past sessions themselves, read-only (Pro).
 - **Scripts and hooks:** `runrook event` reports cron jobs, long scripts and agent hooks to RunRook, with no key and no network. Recipes are in the [events guide](EVENTS.md). <!-- feature: events -->
 - **Cloud agents (Preview):** a **Cloud** page for Claude cloud sessions you start or bring in, GitHub Copilot agent tasks, and the pull requests agents opened in repositories you choose. Each is off until you turn it on. <!-- feature: copilot -->
 - **Viewers:** invite someone to see status from their own device. Viewers never see message text. With Pro, viewers on your network open your invite links without a browser warning. <!-- feature: trusted-links -->
