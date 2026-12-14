@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 544" width="1000" height="544" role="img" aria-labelledby="t d"><title id="t">RunRook keeps your agents' sessions and any connected agent can search them</title><desc id="d">Sessions from Claude Code, Codex and OpenCode flow into RunRook, which keeps its own encrypted copy on your Mac: prompts, replies, commands, plans and errors. When a connected agent asks about earlier work, RunRook answers from that copy, even when the session came from a different agent.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}:root{--L:22s}
+.cap{font-size:11px;letter-spacing:.09em;font-weight:600;fill:#8c8c93}
+.a{animation-duration:var(--L);animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+.wire{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.5}
+.pl{fill:none;stroke-linecap:round;stroke-dasharray:12 188;stroke-dashoffset:16}
+.glow{stroke-width:9;opacity:.22}.core{stroke-width:3}
+.nm{font-size:14px;font-weight:600;fill:#ececee}
+.sub{font-size:11.5px;fill:#8c8c93}
+.t2{font-size:12.5px;fill:#a2a2a8}
+.t1{font-size:12.5px;fill:#ececee}
+.small{font-size:11px;fill:#8c8c93}
+@keyframes halo{0%,100%{opacity:.15}50%{opacity:.5}}
+.halo{animation:halo 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.a,.halo{animation:none!important}.rest{opacity:1!important}.hide-rest{opacity:0!important}}
+@keyframes s-tile{0.0%{opacity:0}1.364%{opacity:1}11.364%{opacity:1}12.727%{opacity:0}100.0%{opacity:0}}@keyframes s-up{0.0%{stroke-dashoffset:24}0.909%{stroke-dashoffset:24}5.0%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes s-pipe{0.0%{stroke-dashoffset:24}5.227%{stroke-dashoffset:24}8.182%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes s-rec{0.0%{opacity:0}7.727%{opacity:0}9.091%{opacity:1}13.636%{opacity:1}15.0%{opacity:0}100.0%{opacity:0}}@keyframes s-say{0.0%{opacity:0}1.364%{opacity:1}14.318%{opacity:1}15.682%{opacity:0}100.0%{opacity:0}}@keyframes q-tile{0.0%{opacity:0}1.364%{opacity:1}22.727%{opacity:1}24.091%{opacity:0}100.0%{opacity:0}}@keyframes q-up{0.0%{stroke-dashoffset:24}1.364%{stroke-dashoffset:24}5.0%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes q-pipe{0.0%{stroke-dashoffset:24}5.227%{stroke-dashoffset:24}7.955%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes q-rec{0.0%{opacity:0}7.727%{opacity:0}9.091%{opacity:1}16.818%{opacity:1}18.182%{opacity:0}100.0%{opacity:0}}@keyframes q-back{0.0%{stroke-dashoffset:24}12.273%{stroke-dashoffset:24}15.0%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes q-home{0.0%{stroke-dashoffset:24}15.227%{stroke-dashoffset:24}19.091%{stroke-dashoffset:-124}100.0%{stroke-dashoffset:-124}}@keyframes q-say{0.0%{opacity:0}1.136%{opacity:1}10.455%{opacity:1}11.591%{opacity:0}100.0%{opacity:0}}@keyframes q-got{0.0%{opacity:0}11.818%{opacity:0}12.955%{opacity:1}23.409%{opacity:1}24.545%{opacity:0}100.0%{opacity:0}}
+.hl,.say{opacity:0}
+.save{fill:rgba(243,169,59,.13);stroke:#58d08a;stroke-width:1.5}
+.save-rec{fill:none;stroke:#58d08a;stroke-width:2}
+.ask{fill:rgba(91,147,255,.16);stroke:#5b93ff;stroke-width:1.5}
+.blu{stroke:#5b93ff}.grn{stroke:#58d08a}
+.save{fill:none;stroke-width:2}
+.say{font-size:12.5px;font-weight:600}
+.pill{font-size:10.5px;font-weight:600;fill:#f3a93b}
+.rec{font-size:13.5px;font-weight:600;fill:#ececee}
+</style><rect width="1000" height="544" rx="20" fill="#0e0e10"/>
+<text class="cap" x="70" y="40">SESSIONS FROM YOUR AGENTS</text>
+<path class="wire" d="M200 122 V146 Q200 158 212 158 H488 Q500 158 500 170 V196"/>
+<path class="wire" d="M500 122 V196"/>
+<path class="wire" d="M800 122 V146 Q800 158 788 158 H512 Q500 158 500 170 V196"/>
+<path class="wire" d="M500 272 V326" style="stroke-width:3"/>
+<path d="M494 187l6 6 6-6" fill="none" stroke="#8c8c93" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 317l6 6 6-6" fill="none" stroke="#8c8c93" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="56" width="260" height="66" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="nm" x="200" y="95" text-anchor="middle">Claude Code</text>
+<rect x="370.0" y="56" width="260" height="66" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="nm" x="500" y="95" text-anchor="middle">Codex</text>
+<rect x="670.0" y="56" width="260" height="66" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="nm" x="800" y="95" text-anchor="middle">OpenCode<tspan class="pill" dx="8">preview</tspan></text>
+<rect x="70" y="326" width="860" height="170" rx="18" fill="#1e1e22" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+<g transform="translate(92 344)" fill="none" stroke="#ececee" stroke-width="1.6" stroke-linecap="round"><ellipse cx="10" cy="4.5" rx="8" ry="3"/><path d="M2 4.5v11c0 1.7 3.6 3 8 3s8-1.3 8-3v-11M2 10c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
+<text class="nm" x="122" y="359" style="font-size:15px">Kept history<tspan class="sub" dx="10" font-weight="400">RunRook’s own copy, encrypted on your Mac</tspan></text>
+<text class="sub" x="908" y="359" text-anchor="end">kept up to a year</text>
+<rect x="90" y="384" width="193" height="76" rx="12" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="rec" x="104" y="409">ledger</text>
+<text class="t2" x="104" y="428" style="font-size:12px">Billing invoice schema</text>
+<rect x="104" y="441" width="56" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="166" y="441" width="34" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="206" y="441" width="48" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="299" y="384" width="193" height="76" rx="12" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="rec" x="313" y="409">storefront</text>
+<text class="t2" x="313" y="428" style="font-size:12px">Checkout tests</text>
+<rect x="313" y="441" width="56" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="375" y="441" width="34" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="415" y="441" width="48" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="508" y="384" width="193" height="76" rx="12" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="rec" x="522" y="409">gateway</text>
+<text class="t2" x="522" y="428" style="font-size:12px">API rate limits</text>
+<rect x="522" y="441" width="56" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="584" y="441" width="34" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="624" y="441" width="48" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="717" y="384" width="193" height="76" rx="12" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<text class="rec" x="731" y="409">api</text>
+<text class="t2" x="731" y="428" style="font-size:12px">Search indexing</text>
+<rect x="731" y="441" width="56" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="793" y="441" width="34" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<rect x="833" y="441" width="48" height="6" rx="3" fill="rgba(255,255,255,.07)"/>
+<text class="sub" x="500" y="482" text-anchor="middle">Prompts · replies · commands · plans · errors. What looks like a key or password is removed.</text>
+<rect class="hl save a" style="animation-name:s-tile;animation-delay:0.0s" x="70.0" y="56" width="260" height="66" rx="14"/>
+<rect class="hl save-rec a" style="animation-name:s-rec;animation-delay:0.0s" x="90" y="384" width="193" height="76" rx="12"/>
+<path class="pl glow grn a" style="animation-name:s-up;animation-delay:0.0s" d="M200 122 V146 Q200 158 212 158 H488 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-up;animation-delay:0.0s" d="M200 122 V146 Q200 158 212 158 H488 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl glow grn a" style="animation-name:s-pipe;animation-delay:0.0s" d="M500 272 V326" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-pipe;animation-delay:0.0s" d="M500 272 V326" pathLength="100"/>
+<rect class="hl save a" style="animation-name:s-tile;animation-delay:3.5s" x="370.0" y="56" width="260" height="66" rx="14"/>
+<rect class="hl save-rec a" style="animation-name:s-rec;animation-delay:3.5s" x="299" y="384" width="193" height="76" rx="12"/>
+<path class="pl glow grn a" style="animation-name:s-up;animation-delay:3.5s" d="M500 122 V196" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-up;animation-delay:3.5s" d="M500 122 V196" pathLength="100"/>
+<path class="pl glow grn a" style="animation-name:s-pipe;animation-delay:3.5s" d="M500 272 V326" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-pipe;animation-delay:3.5s" d="M500 272 V326" pathLength="100"/>
+<rect class="hl save a" style="animation-name:s-tile;animation-delay:7.0s" x="670.0" y="56" width="260" height="66" rx="14"/>
+<rect class="hl save-rec a" style="animation-name:s-rec;animation-delay:7.0s" x="508" y="384" width="193" height="76" rx="12"/>
+<path class="pl glow grn a" style="animation-name:s-up;animation-delay:7.0s" d="M800 122 V146 Q800 158 788 158 H512 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-up;animation-delay:7.0s" d="M800 122 V146 Q800 158 788 158 H512 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl glow grn a" style="animation-name:s-pipe;animation-delay:7.0s" d="M500 272 V326" pathLength="100"/>
+<path class="pl core grn a" style="animation-name:s-pipe;animation-delay:7.0s" d="M500 272 V326" pathLength="100"/>
+<rect class="hl ask a" style="animation-name:q-tile;animation-delay:10.5s" x="370.0" y="56" width="260" height="66" rx="14"/>
+<rect class="hl ask a" style="animation-name:q-rec;animation-delay:10.5s" x="90" y="384" width="193" height="76" rx="12"/>
+<path class="pl glow blu a" style="animation-name:q-up;animation-delay:10.5s" d="M500 122 V196" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-up;animation-delay:10.5s" d="M500 122 V196" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-pipe;animation-delay:10.5s" d="M500 272 V326" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-pipe;animation-delay:10.5s" d="M500 272 V326" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-back;animation-delay:10.5s" d="M500 326 V272" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-back;animation-delay:10.5s" d="M500 326 V272" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-home;animation-delay:10.5s" d="M500 196 V122" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-home;animation-delay:10.5s" d="M500 196 V122" pathLength="100"/>
+<rect class="hl ask a" style="animation-name:q-tile;animation-delay:16.0s" x="70.0" y="56" width="260" height="66" rx="14"/>
+<rect class="hl ask a" style="animation-name:q-rec;animation-delay:16.0s" x="299" y="384" width="193" height="76" rx="12"/>
+<path class="pl glow blu a" style="animation-name:q-up;animation-delay:16.0s" d="M200 122 V146 Q200 158 212 158 H488 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-up;animation-delay:16.0s" d="M200 122 V146 Q200 158 212 158 H488 Q500 158 500 170 V196" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-pipe;animation-delay:16.0s" d="M500 272 V326" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-pipe;animation-delay:16.0s" d="M500 272 V326" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-back;animation-delay:16.0s" d="M500 326 V272" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-back;animation-delay:16.0s" d="M500 326 V272" pathLength="100"/>
+<path class="pl glow blu a" style="animation-name:q-home;animation-delay:16.0s" d="M500 196 V170 Q500 158 488 158 H212 Q200 158 200 146 V122" pathLength="100"/>
+<path class="pl core blu a" style="animation-name:q-home;animation-delay:16.0s" d="M500 196 V170 Q500 158 488 158 H212 Q200 158 200 146 V122" pathLength="100"/>
+<rect x="400" y="196" width="200" height="76" rx="18" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(449 234.0) scale(0.1059) translate(-600 -600)"/>
+<text x="478" y="240.0" style="font-size:17px;font-weight:700" fill="#111113">RunRook</text>
+<text class="say a" style="animation-name:s-say;animation-delay:0.0s" x="520" y="304" fill="#58d08a">Saving a Claude Code session</text>
+<text class="say a" style="animation-name:s-say;animation-delay:3.5s" x="520" y="304" fill="#58d08a">Saving a Codex session</text>
+<text class="say a" style="animation-name:s-say;animation-delay:7.0s" x="520" y="304" fill="#58d08a">Saving an OpenCode session</text>
+<text class="say a" style="animation-name:q-say;animation-delay:10.5s" x="520" y="304" fill="#9dbcff">Codex asks about earlier work · Pro</text>
+<text class="say a" style="animation-name:q-got;animation-delay:10.5s" x="520" y="304" fill="#9dbcff">Answered from a saved Claude Code session</text>
+<text class="say a" style="animation-name:q-say;animation-delay:16.0s" x="520" y="304" fill="#9dbcff">Claude Code asks about earlier work · Pro</text>
+<text class="say a" style="animation-name:q-got;animation-delay:16.0s" x="520" y="304" fill="#9dbcff">Answered from a saved Codex session</text>
+<text class="say rest" x="520" y="304" fill="#a2a2a8">Saved sessions, for the agents you connect · Pro</text>
+<text class="sub" x="500" y="526" text-anchor="middle">Agents can only read it, and only the projects you allow. What an agent reads goes to its own model provider.</text>
+</svg>
