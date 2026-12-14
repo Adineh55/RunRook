@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d"><title id="t">RunRook watches agents on all your computers</title><desc id="d">Four computers each run an AI agent: a Mac mini, a Windows desktop and a Linux workstation on your network, and a cloud server. When an agent waits for you, RunRook on your Mac sends a notification, shows which computer it is on, and opens that session when you click.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}:root{--L:20s}
+.cap{font-size:11px;letter-spacing:.09em;font-weight:600;fill:#8c8c93}
+.a{animation-duration:var(--L);animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+.wire{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.5}
+.pl{fill:none;stroke-linecap:round;stroke-dasharray:12 188;stroke-dashoffset:16}
+.glow{stroke-width:9;opacity:.22}.core{stroke-width:3}
+.nm{font-size:14px;font-weight:600;fill:#ececee}
+.sub{font-size:11.5px;fill:#8c8c93}
+.t2{font-size:12.5px;fill:#a2a2a8}
+.t1{font-size:12.5px;fill:#ececee}
+.small{font-size:11px;fill:#8c8c93}
+@keyframes halo{0%,100%{opacity:.15}50%{opacity:.5}}
+.halo{animation:halo 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.a,.halo{animation:none!important}.rest{opacity:1!important}.hide-rest{opacity:0!important}}
+@keyframes wait{0.0%{opacity:0}1.25%{opacity:1}20.0%{opacity:1}21.5%{opacity:0}100.0%{opacity:0}}@keyframes work{0.0%{opacity:1}1.25%{opacity:0}20.0%{opacity:0}21.5%{opacity:1}100.0%{opacity:1}}@keyframes up{0.0%{stroke-dashoffset:16}2.0%{stroke-dashoffset:16}6.0%{stroke-dashoffset:-116}100.0%{stroke-dashoffset:-116}}@keyframes hubwire{0.0%{stroke-dashoffset:16}6.5%{stroke-dashoffset:16}10.0%{stroke-dashoffset:-116}100.0%{stroke-dashoffset:-116}}@keyframes ban{0.0%{opacity:0;transform:translateY(-10px)}9.5%{opacity:0;transform:translateY(-10px)}11.25%{opacity:1;transform:translateY(0)}19.5%{opacity:1;transform:translateY(0)}21.25%{opacity:0;transform:translateY(-10px)}100.0%{opacity:0;transform:translateY(-10px)}}@keyframes ring{0.0%{opacity:0;transform:scale(.94)}6.0%{opacity:0;transform:scale(.94)}6.5%{opacity:.9;transform:scale(1)}10.5%{opacity:0;transform:scale(1.2)}100.0%{opacity:0;transform:scale(1.2)}}
+.ring{fill:none;stroke:#f3a93b;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.wait,.ban{opacity:0}
+.ban{transform-box:view-box}
+.amb{stroke:#f3a93b}
+.ind{font-size:11.5px}
+</style><rect width="1000" height="520" rx="20" fill="#0e0e10"/>
+<text class="cap" x="24" y="42">YOUR COMPUTERS</text>
+<text class="cap" x="660" y="42">YOUR MAC</text>
+<path class="wire" d="M340 104.0 C 400 104.0, 396 260, 452 260"/>
+<path class="wire" d="M340 206.0 C 400 206.0, 396 260, 452 260"/>
+<path class="wire" d="M340 308.0 C 400 308.0, 396 260, 452 260"/>
+<path class="wire" d="M340 410.0 C 400 410.0, 396 260, 452 260"/>
+<path class="wire" d="M548 260 H660"/>
+<rect x="24" y="60" width="316" height="88" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:0s" x="24" y="60" width="316" height="88" rx="14" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<g transform="translate(40 74)" fill="none" stroke="#a2a2a8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="10" width="19" height="7" rx="2.2"/><path d="M6 13.5h2"/></g>
+<text class="nm" x="76" y="88">Office Mac mini</text>
+<text class="sub" x="76" y="105">On your network · Mac</text>
+<path d="M40 116H324" stroke="rgba(255,255,255,.11)"/>
+<text class="t1" x="40" y="137">Claude Code<tspan fill="#8c8c93"> · gateway</tspan></text>
+<g class="work a" style="animation-name:work;animation-delay:0s"><circle class="halo" cx="268" cy="133" r="5" fill="#58d08a"/><circle cx="268" cy="133" r="3" fill="#58d08a"/><text class="t2" x="324" y="137" text-anchor="end">Working</text></g>
+<g class="wait a" style="animation-name:wait;animation-delay:0s"><text class="ind" x="324" y="137" text-anchor="end" font-weight="600" fill="#f3a93b">● Waiting for your input</text></g>
+<rect x="24" y="162" width="316" height="88" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:5s" x="24" y="162" width="316" height="88" rx="14" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<g transform="translate(40 176)" fill="none" stroke="#a2a2a8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></g>
+<text class="nm" x="76" y="190">Windows desktop</text>
+<text class="sub" x="76" y="207">On your network · Windows</text>
+<path d="M40 218H324" stroke="rgba(255,255,255,.11)"/>
+<text class="t1" x="40" y="239">Codex<tspan fill="#8c8c93"> · storefront</tspan></text>
+<g class="work a" style="animation-name:work;animation-delay:5s"><circle class="halo" cx="268" cy="235" r="5" fill="#58d08a"/><circle cx="268" cy="235" r="3" fill="#58d08a"/><text class="t2" x="324" y="239" text-anchor="end">Working</text></g>
+<g class="wait a" style="animation-name:wait;animation-delay:5s"><text class="ind" x="324" y="239" text-anchor="end" font-weight="600" fill="#f3a93b">● Waiting for approval</text></g>
+<rect x="24" y="264" width="316" height="88" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:10s" x="24" y="264" width="316" height="88" rx="14" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<g transform="translate(40 278)" fill="none" stroke="#a2a2a8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.95A6 6 0 0 1 18 9.6 4.2 4.2 0 0 1 17.4 18Z"/></g>
+<text class="nm" x="76" y="292">build-01</text>
+<text class="sub" x="76" y="309">Cloud server · Linux, over SSH</text>
+<path d="M40 320H324" stroke="rgba(255,255,255,.11)"/>
+<text class="t1" x="40" y="341">Claude Code<tspan fill="#8c8c93"> · ledger</tspan></text>
+<g class="work a" style="animation-name:work;animation-delay:10s"><circle class="halo" cx="268" cy="337" r="5" fill="#58d08a"/><circle cx="268" cy="337" r="3" fill="#58d08a"/><text class="t2" x="324" y="341" text-anchor="end">Working</text></g>
+<g class="wait a" style="animation-name:wait;animation-delay:10s"><text class="ind" x="324" y="341" text-anchor="end" font-weight="600" fill="#f3a93b">● Waiting for approval</text></g>
+<rect x="24" y="366" width="316" height="88" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:15s" x="24" y="366" width="316" height="88" rx="14" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<g transform="translate(40 380)" fill="none" stroke="#a2a2a8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="10" rx="1.8"/><path d="M2.5 19h19"/></g>
+<text class="nm" x="76" y="394">Linux workstation</text>
+<text class="sub" x="76" y="411">On your network · Linux</text>
+<path d="M40 422H324" stroke="rgba(255,255,255,.11)"/>
+<text class="t1" x="40" y="443">Codex<tspan fill="#8c8c93"> · api</tspan></text>
+<g class="work a" style="animation-name:work;animation-delay:15s"><circle class="halo" cx="268" cy="439" r="5" fill="#58d08a"/><circle cx="268" cy="439" r="3" fill="#58d08a"/><text class="t2" x="324" y="443" text-anchor="end">Working</text></g>
+<g class="wait a" style="animation-name:wait;animation-delay:15s"><text class="ind" x="324" y="443" text-anchor="end" font-weight="600" fill="#f3a93b">● Waiting for your input</text></g>
+<path class="pl glow amb a" style="animation-name:up;animation-delay:0s" d="M340 104.0 C 400 104.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:up;animation-delay:0s" d="M340 104.0 C 400 104.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:hubwire;animation-delay:0s" d="M548 260 H660" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:hubwire;animation-delay:0s" d="M548 260 H660" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:up;animation-delay:5s" d="M340 206.0 C 400 206.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:up;animation-delay:5s" d="M340 206.0 C 400 206.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:hubwire;animation-delay:5s" d="M548 260 H660" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:hubwire;animation-delay:5s" d="M548 260 H660" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:up;animation-delay:10s" d="M340 308.0 C 400 308.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:up;animation-delay:10s" d="M340 308.0 C 400 308.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:hubwire;animation-delay:10s" d="M548 260 H660" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:hubwire;animation-delay:10s" d="M548 260 H660" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:up;animation-delay:15s" d="M340 410.0 C 400 410.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:up;animation-delay:15s" d="M340 410.0 C 400 410.0, 396 260, 452 260" pathLength="100"/>
+<path class="pl glow amb a" style="animation-name:hubwire;animation-delay:15s" d="M548 260 H660" pathLength="100"/>
+<path class="pl core amb a" style="animation-name:hubwire;animation-delay:15s" d="M548 260 H660" pathLength="100"/>
+<rect x="452" y="212" width="96" height="96" rx="24" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(500 260) scale(0.1353) translate(-600 -600)"/>
+<rect class="ring a" style="animation-name:ring;animation-delay:0s" x="446" y="206" width="108" height="108" rx="30"/>
+<rect class="ring a" style="animation-name:ring;animation-delay:5s" x="446" y="206" width="108" height="108" rx="30"/>
+<rect class="ring a" style="animation-name:ring;animation-delay:10s" x="446" y="206" width="108" height="108" rx="30"/>
+<rect class="ring a" style="animation-name:ring;animation-delay:15s" x="446" y="206" width="108" height="108" rx="30"/>
+<text class="nm" x="500" y="334" text-anchor="middle">RunRook</text>
+<text class="sub" x="500" y="352" text-anchor="middle">watches every session</text>
+<rect x="660" y="60" width="316" height="394" rx="14" fill="#17171a" stroke="rgba(255,255,255,.11)"/>
+<path d="M660 88V74a14 14 0 0 1 14-14H962a14 14 0 0 1 14 14V88Z" fill="#1e1e22"/>
+<text class="t1" x="676" y="79" font-weight="600" style="font-size:11.5px">RunRook</text>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#ececee" transform="translate(950 74) scale(0.0441) translate(-600 -600)"/>
+<circle class="ban a" style="animation-name:ban;animation-delay:0s" cx="959" cy="68" r="3.6" fill="#f3a93b"/>
+<circle class="ban a" style="animation-name:ban;animation-delay:5s" cx="959" cy="68" r="3.6" fill="#f3a93b"/>
+<circle class="ban a" style="animation-name:ban;animation-delay:10s" cx="959" cy="68" r="3.6" fill="#f3a93b"/>
+<circle class="ban a" style="animation-name:ban;animation-delay:15s" cx="959" cy="68" r="3.6" fill="#f3a93b"/>
+<g class="ban a rest" style="animation-name:ban;animation-delay:0s">
+<rect x="676" y="100" width="284" height="92" rx="14" fill="#1e1e22" stroke="rgba(255,255,255,.18)"/>
+<rect x="688" y="112" width="22" height="22" rx="6" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(699 123) scale(0.0353) translate(-600 -600)"/>
+<text class="small" x="718" y="127" font-weight="600">RunRook</text>
+<text class="small" x="948" y="127" text-anchor="end">now</text>
+<text class="nm" x="688" y="156" style="font-size:13.5px">gateway needs you</text>
+<text class="t2" x="688" y="175" style="font-size:12px">Claude Code is waiting for your input.</text>
+</g>
+<g class="ban a" style="animation-name:ban;animation-delay:5s">
+<rect x="676" y="100" width="284" height="92" rx="14" fill="#1e1e22" stroke="rgba(255,255,255,.18)"/>
+<rect x="688" y="112" width="22" height="22" rx="6" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(699 123) scale(0.0353) translate(-600 -600)"/>
+<text class="small" x="718" y="127" font-weight="600">RunRook</text>
+<text class="small" x="948" y="127" text-anchor="end">now</text>
+<text class="nm" x="688" y="156" style="font-size:13.5px">storefront needs you</text>
+<text class="t2" x="688" y="175" style="font-size:12px">Codex wants to run Bash.</text>
+</g>
+<g class="ban a" style="animation-name:ban;animation-delay:10s">
+<rect x="676" y="100" width="284" height="92" rx="14" fill="#1e1e22" stroke="rgba(255,255,255,.18)"/>
+<rect x="688" y="112" width="22" height="22" rx="6" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(699 123) scale(0.0353) translate(-600 -600)"/>
+<text class="small" x="718" y="127" font-weight="600">RunRook</text>
+<text class="small" x="948" y="127" text-anchor="end">now</text>
+<text class="nm" x="688" y="156" style="font-size:13.5px">ledger needs you</text>
+<text class="t2" x="688" y="175" style="font-size:12px">Claude Code wants to run Bash.</text>
+</g>
+<g class="ban a" style="animation-name:ban;animation-delay:15s">
+<rect x="676" y="100" width="284" height="92" rx="14" fill="#1e1e22" stroke="rgba(255,255,255,.18)"/>
+<rect x="688" y="112" width="22" height="22" rx="6" fill="#f2f2f3"/>
+<path d="M765 595.553V507.385C765 465.199 730.801 431 688.614 431H436L587.513 595.553H436V692.614C436 734.801 470.199 769 512.386 769H747.216L587.513 595.553H765Z" fill="#111113" transform="translate(699 123) scale(0.0353) translate(-600 -600)"/>
+<text class="small" x="718" y="127" font-weight="600">RunRook</text>
+<text class="small" x="948" y="127" text-anchor="end">now</text>
+<text class="nm" x="688" y="156" style="font-size:13.5px">api needs you</text>
+<text class="t2" x="688" y="175" style="font-size:12px">Codex is waiting for your input.</text>
+</g>
+<text class="cap" x="676" y="246">SESSIONS</text>
+<rect x="676" y="258" width="284" height="36" rx="10" fill="none" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:0s" x="676" y="258" width="284" height="36" rx="10" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<text class="t1" x="690" y="280" style="font-size:12px">Office Mac mini<tspan fill="#8c8c93"> · gateway</tspan></text>
+<text class="small work a" style="animation-name:work;animation-delay:0s" x="946" y="280" text-anchor="end">Working</text>
+<text class="wait a" style="animation-name:wait;animation-delay:0s;font-size:11px;font-weight:600" x="946" y="280" text-anchor="end" fill="#f3a93b">Needs you</text>
+<rect x="676" y="302" width="284" height="36" rx="10" fill="none" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:5s" x="676" y="302" width="284" height="36" rx="10" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<text class="t1" x="690" y="324" style="font-size:12px">Windows desktop<tspan fill="#8c8c93"> · storefront</tspan></text>
+<text class="small work a" style="animation-name:work;animation-delay:5s" x="946" y="324" text-anchor="end">Working</text>
+<text class="wait a" style="animation-name:wait;animation-delay:5s;font-size:11px;font-weight:600" x="946" y="324" text-anchor="end" fill="#f3a93b">Needs you</text>
+<rect x="676" y="346" width="284" height="36" rx="10" fill="none" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:10s" x="676" y="346" width="284" height="36" rx="10" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<text class="t1" x="690" y="368" style="font-size:12px">build-01<tspan fill="#8c8c93"> · ledger</tspan></text>
+<text class="small work a" style="animation-name:work;animation-delay:10s" x="946" y="368" text-anchor="end">Working</text>
+<text class="wait a" style="animation-name:wait;animation-delay:10s;font-size:11px;font-weight:600" x="946" y="368" text-anchor="end" fill="#f3a93b">Needs you</text>
+<rect x="676" y="390" width="284" height="36" rx="10" fill="none" stroke="rgba(255,255,255,.11)"/>
+<rect class="wait a" style="animation-name:wait;animation-delay:15s" x="676" y="390" width="284" height="36" rx="10" fill="rgba(243,169,59,.13)" stroke="rgba(243,169,59,.5)" stroke-width="1.5"/>
+<text class="t1" x="690" y="412" style="font-size:12px">Linux workstation<tspan fill="#8c8c93"> · api</tspan></text>
+<text class="small work a" style="animation-name:work;animation-delay:15s" x="946" y="412" text-anchor="end">Working</text>
+<text class="wait a" style="animation-name:wait;animation-delay:15s;font-size:11px;font-weight:600" x="946" y="412" text-anchor="end" fill="#f3a93b">Needs you</text>
+<text class="sub" x="500" y="494" text-anchor="middle">Click the alert to open that session and see what it is asking.</text>
+</svg>
