@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Adineh55/RunRook/releases/latest"><img src="https://img.shields.io/github/v/release/Adineh55/RunRook?label=release&amp;color=2f6fed" alt="Latest release"></a>
-  <a href="#install"><img src="https://img.shields.io/badge/macOS_14%2B-Apple_silicon-555" alt="macOS 14 or later on Apple silicon"></a>
-  <a href="#verifying-a-download"><img src="https://img.shields.io/badge/signed-notarized_by_Apple-555" alt="Signed and notarized by Apple"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary%2C_free_to_use-555" alt="Proprietary licence, free to use"></a>
+  <a href="https://github.com/Adineh55/RunRook/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-release-dark.svg"><img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-release-light.svg" height="32" alt="Latest release"></picture></a>
+  <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-macos-dark.svg"><img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-macos-light.svg" height="32" alt="macOS 14 or later on Apple silicon"></picture></a>
+  <a href="#verifying-a-download"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-notarized-dark.svg"><img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-notarized-light.svg" height="32" alt="Signed and notarized by Apple"></picture></a>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-free-dark.svg"><img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/badge-free-light.svg" height="32" alt="Free to use, under RunRook's licence"></picture></a>
 </p>
 
 <p align="center">
