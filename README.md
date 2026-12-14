@@ -9,13 +9,149 @@
   Know what each agent is doing, what it did, and when it needs you.
 </p>
 
+<p align="center">
+  <a href="https://github.com/Adineh55/RunRook/releases/latest"><img src="https://img.shields.io/github/v/release/Adineh55/RunRook?label=release&amp;color=2f6fed" alt="Latest release"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/macOS_14%2B-Apple_silicon-555" alt="macOS 14 or later on Apple silicon"></a>
+  <a href="#verifying-a-download"><img src="https://img.shields.io/badge/signed-notarized_by_Apple-555" alt="Signed and notarized by Apple"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary%2C_free_to_use-555" alt="Proprietary licence, free to use"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Adineh55/RunRook/releases/latest"><b>Download</b></a> ·
+  <a href="https://runrook.app">Website</a> ·
+  <a href="https://runrook.app/docs/">Docs</a> ·
+  <a href="https://runrook.app/benchmarks/context-retrieval/">Benchmark</a> ·
+  <a href="#install-with-homebrew">Homebrew</a> ·
+  <a href="mailto:support@runrook.app">Support</a>
+</p>
+
 ---
 
 **[Download the latest RunRook](https://github.com/Adineh55/RunRook/releases/latest)** (more at **[runrook.app](https://runrook.app)**) — open the DMG and drag RunRook to Applications. macOS 14 or later on Apple silicon. Free to use; Pro removes the limits. Updates install automatically. Prefer the terminal? See [Install with Homebrew](#install-with-homebrew).
 
 This repository holds RunRook's releases only. The app's source is private.
 
-## Install with Homebrew
+## What RunRook does
+
+Your agents run in terminals, in desktop apps and on servers, and each one stops now and then to wait for you. RunRook is one native Mac app for all of them, and it does two things:
+
+- **[AI agent monitoring](#ai-agent-monitoring):** know what every agent is doing, and when one needs you.
+- **[Cross-platform context retrieval](#cross-platform-context-retrieval):** pick up where any session left off, whichever agent ran it.
+
+## AI agent monitoring
+
+**Stop checking terminals. Get told when an agent needs you.**
+
+You start a migration on a server, a refactor on the Mac mini and a test run on the Windows PC, then go and do something else. A while later one of them has stopped to ask whether it may run a command, and it will wait until you notice.
+
+RunRook notices for you. It reads each session's transcript, on your Mac or through a small helper on your other computers, and works out whether the agent is working, waiting for you, finished or failed. When one waits, you get a notification and the menu bar shows it. Click it to open the session: what it asked, what it ran and what failed.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-monitoring-dark.svg">
+  <img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-monitoring-light.svg" width="100%" alt="A Mac mini, a Windows desktop, a cloud server and a Linux workstation each run an AI agent. When one waits for you, RunRook on your Mac sends a notification and shows which computer it is on.">
+</picture>
+<p align="center"><sub>Example computers and sessions.</sub></p>
+
+- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor and OpenCode (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
+- **"Needs you" alerts** in Notification Center and the menu bar when an agent waits for you.
+- **Answer and follow up:** pick an answer to an agent's question, send a follow-up, or continue a closed Claude Code or Codex session inside RunRook, with Allow and Deny for its permission prompts. Only you can reply.
+- **Your other computers:** add a Mac, Linux or Windows computer with one setup command and a matching code. Add a Linux server over SSH with the setup you already use: RunRook shows its fingerprint to compare, keeps its helper up to date and finds agents in containers under your account. <!-- feature: server-history -->
+- **Viewers:** invite someone to see status from their own device. Viewers never see message text. With Pro, viewers on your network open your invite links without a browser warning. <!-- feature: trusted-links -->
+
+[More in the docs](https://runrook.app/docs/features/)
+
+## Cross-platform context retrieval
+
+**Pick up where any session left off, even one from a different agent.**
+
+Last week you and Claude Code settled why billing keeps the old invoice IDs. Today you're in Codex, and the reason is buried in a transcript that Claude Code deletes after 30 days, if compaction hasn't squeezed it out first.
+
+RunRook keeps its own encrypted copy, on your Mac, of your Claude Code, Codex and OpenCode (preview) sessions: your prompts, the replies, commands, plans and errors. It never keeps the agent's thinking, and it removes anything that looks like a key or password. Search it yourself, hand it to another chat, or let an agent ask.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-context-dark.svg">
+  <img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-context-light.svg" width="100%" alt="Sessions from Claude Code, Codex and OpenCode go into RunRook, which keeps its own encrypted copy on your Mac. A connected agent that asks about earlier work is answered from that copy, even when another agent ran the session.">
+</picture>
+<p align="center"><sub>Example sessions.</sub></p>
+
+- **Search:** press ⌘K to search everything RunRook kept.
+- **Copy context:** get a summary of a session to paste into another chat or agent.
+- **Agent access** (`Pro`): connect Claude Code, Codex, Antigravity CLI or another MCP app (Claude desktop chat, Cursor and LM Studio in preview), and it searches your past sessions itself, read-only, in the projects you allow. What an agent reads goes to its own model provider.
+- **Server history, even while your Mac sleeps:** tick **Kept here** to copy a server's Claude Code and Codex history to your Mac, encrypted. Watch mode saves what its agents do, sealed with your Mac's key, until your Mac collects it. <!-- feature: watch -->
+
+### Does retrieval work?
+
+We measured agents answering questions from RunRook's history.
+
+| What we measured | Result |
+| --- | --- |
+| Correct answers on test cases: 12 cases, 3 runs each, with Claude, Codex and Gemini 4 Neon<sup>1</sup> | **108 of 108** |
+| Correct answers on long real sessions: 5 cases, 3 runs each, with Claude | **14 of 15** |
+| Security checks: scope, redaction, plan gate, revocation | **6 of 6** |
+| Search across 1,000 sessions, 95th percentile | **14 to 210 ms** |
+| Tokens an agent reads from long sessions, since search inside a session was added | **19% fewer** |
+
+<sup>1</sup> Used to run the benchmark; not a supported connection. Method, limits and the one miss: [runrook.app/benchmarks](https://runrook.app/benchmarks/context-retrieval/).
+
+## Integrations
+
+**Supported** means checked on real sessions. **Preview** means RunRook reads real data, but the format is undocumented or not everything has been checked end to end.
+
+### Coding agents
+
+| Agent | Status | Sessions | "Needs you" | Kept history |
+| --- | --- | --- | --- | --- |
+| Claude Code, in the terminal and the Claude app | Supported | Yes | Yes | Yes |
+| Codex, in the terminal, `codex exec`, the SDK and the app | Supported | Yes | Yes, some inferred | Yes |
+| Claude Agent SDK, Python and TypeScript | Supported | Yes, read-only | Yes | Yes |
+| OpenCode 2.x, desktop app and CLI | Preview | Yes | Yes | Yes <!-- feature: opencode --> |
+| Cursor and `cursor-agent` | Preview | Yes | Question cards only | No |
+| Pi | Preview | Status only | No | No |
+
+Any other agent, cron job or long script can report its runs and questions with `runrook event`: see the [events guide](EVENTS.md). <!-- feature: events -->
+
+### Agents that can search your history (Pro)
+
+| Status | Agent or app |
+| --- | --- |
+| Supported | Claude Code, Codex, Antigravity CLI, other MCP apps |
+| Preview | Claude desktop chat, Cursor, LM Studio |
+
+### Local models
+
+RunRook shows what is loaded. It never loads, unloads or prompts a model.
+
+| Program | Status | What RunRook shows |
+| --- | --- | --- |
+| Ollama | Supported | Loaded models and memory; `ollama run` chats as status only |
+| Ollama's Mac app chats | Preview | Prompts and replies <!-- feature: ollama-app --> |
+| LM Studio | Supported; chats in preview | Loaded models; chat titles, prompts and replies |
+| llama.cpp, vLLM, LocalAI, Jan, GPT4All, MLX LM, Msty | Preview | Loaded models only |
+
+### Computers
+
+| Computer | Status |
+| --- | --- |
+| Mac with Apple silicon, macOS 14 or later (runs the app) | Supported |
+| Linux, x86_64 or arm64, over SSH or your network | Supported |
+| Windows 10 or 11, x64, over your network | Supported for Claude Code and Codex |
+| Another Mac, over SSH or your network | Not tested yet |
+
+Intel Macs and WSL aren't supported.
+
+### Cloud (Preview)
+
+Each is off until you turn it on, and lives on the **Cloud** page.
+
+- Claude Code on the web: continue a session in the cloud, or bring a cloud session back. <!-- feature: claude-cloud -->
+- GitHub Copilot: its coding agent tasks, and which are waiting for you. <!-- feature: copilot -->
+- GitHub activity: the pull requests agents opened in repositories you choose. <!-- feature: github-activity -->
+
+## Install
+
+Download the DMG from the [latest release](https://github.com/Adineh55/RunRook/releases/latest), open it and drag RunRook to Applications. It needs macOS 14 or later on Apple silicon, and updates itself.
+
+### Install with Homebrew
 
 If you manage your Mac's apps with [Homebrew](https://brew.sh), copy this into Terminal:
 
@@ -49,18 +185,6 @@ runrook doctor    # what RunRook finds on this Mac, with private details redacte
 - `runrook doctor` is the one to paste into an [issue](https://github.com/Adineh55/RunRook/issues) when something isn't found.
 - `runrook event` reports a script, cron job or agent hook to RunRook: see the [events guide](EVENTS.md). <!-- feature: events -->
 - `runrook open` starts a separate local copy of RunRook in your browser. It's a developer path; for everyday use, open the app.
-
-## What you get
-
-- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor and OpenCode (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
-- **"Needs you" alerts** in Notification Center and the menu bar when an agent waits for you.
-- **Answer and follow up:** pick an answer to an agent's question, send a follow-up, or continue a closed Claude Code or Codex session inside RunRook, with Allow and Deny for its permission prompts. Only you can reply.
-- **Your other computers:** add a Mac, Linux or Windows computer with one setup command and a matching code. Add a Linux server over SSH with the setup you already use: RunRook shows its fingerprint to compare, keeps its helper up to date and finds agents in containers under your account. <!-- feature: server-history -->
-- **Server history, even while your Mac sleeps:** tick **Kept here** to copy a server's Claude Code and Codex history to your Mac, encrypted. Watch mode saves what its agents do, sealed with your Mac's key, until your Mac collects it. <!-- feature: watch -->
-- **Search and carry over context:** ⌘K searches kept history, **Copy context** makes a summary to paste into another chat or agent, and **Settings › Agents** lets Claude, Codex, Cursor, LM Studio and other apps you connect, such as Antigravity CLI, search your past sessions themselves, read-only (Pro).
-- **Scripts and hooks:** `runrook event` reports cron jobs, long scripts and agent hooks to RunRook, with no key and no network. Recipes are in the [events guide](EVENTS.md). <!-- feature: events -->
-- **Cloud agents (Preview):** a **Cloud** page for Claude cloud sessions you start or bring in, GitHub Copilot agent tasks, and the pull requests agents opened in repositories you choose. Each is off until you turn it on. <!-- feature: copilot -->
-- **Viewers:** invite someone to see status from their own device. Viewers never see message text. With Pro, viewers on your network open your invite links without a browser warning. <!-- feature: trusted-links -->
 
 ## Plans
 
@@ -115,7 +239,7 @@ spctl -a -vv -t open --context context:primary-signature ~/Downloads/RunRook-*.d
 
 ## Help and feedback
 
-Guides and news: [runrook.app](https://runrook.app). Open an [issue](https://github.com/Adineh55/RunRook/issues) for bugs and ideas, or write to [hey@runrook.app](mailto:hey@runrook.app); for help, [support@runrook.app](mailto:support@runrook.app). Report a security problem privately: see [SECURITY.md](SECURITY.md). You can support development on [Ko-fi](https://ko-fi.com/adineh) or [PayPal](https://paypal.me/adineh55).
+Guides and news: [runrook.app](https://runrook.app), with the [docs](https://runrook.app/docs/) and [benchmarks](https://runrook.app/benchmarks/). Open an [issue](https://github.com/Adineh55/RunRook/issues) for bugs and ideas, or write to [hey@runrook.app](mailto:hey@runrook.app); for help, [support@runrook.app](mailto:support@runrook.app). Report a security problem privately: see [SECURITY.md](SECURITY.md). You can support development on [Ko-fi](https://ko-fi.com/adineh) or [PayPal](https://paypal.me/adineh55).
 
 ## License
 
