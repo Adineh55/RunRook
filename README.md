@@ -52,7 +52,7 @@ RunRook notices for you. It reads each session's transcript, on your Mac or thro
 </picture>
 <p align="center"><sub>Example computers and sessions.</sub></p>
 
-- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor, OpenCode and Antigravity (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
+- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 30 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor, OpenCode and Antigravity (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
 - **"Needs you" alerts** in Notification Center and the menu bar when an agent waits for you.
 - **Answer and follow up:** pick an answer to an agent's question, send a follow-up, or continue a closed Claude Code or Codex session inside RunRook, with Allow and Deny for its permission prompts. Only you can reply.
 - **Your other computers:** add a Mac, Linux or Windows computer with one setup command and a matching code. Add a Linux server over SSH with the setup you already use: RunRook shows its fingerprint to compare, keeps its helper up to date and finds agents in containers under your account. <!-- feature: server-history -->
