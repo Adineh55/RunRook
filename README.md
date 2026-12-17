@@ -52,7 +52,7 @@ RunRook notices for you. It reads each session's transcript, on your Mac or thro
 </picture>
 <p align="center"><sub>Example computers and sessions.</sub></p>
 
-- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor and OpenCode (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
+- **Every session in one list:** Claude Code and Codex (live, started before RunRook opened, and the last 7 days), agents built on the Claude Agent SDK, local models in Ollama and LM Studio, and Cursor, OpenCode and Antigravity (preview). Open one for its story: your messages, the agent's replies, the commands it ran and what failed.
 - **"Needs you" alerts** in Notification Center and the menu bar when an agent waits for you.
 - **Answer and follow up:** pick an answer to an agent's question, send a follow-up, or continue a closed Claude Code or Codex session inside RunRook, with Allow and Deny for its permission prompts. Only you can reply.
 - **Your other computers:** add a Mac, Linux or Windows computer with one setup command and a matching code. Add a Linux server over SSH with the setup you already use: RunRook shows its fingerprint to compare, keeps its helper up to date and finds agents in containers under your account. <!-- feature: server-history -->
@@ -66,11 +66,11 @@ RunRook notices for you. It reads each session's transcript, on your Mac or thro
 
 Last week you and Claude Code settled why billing keeps the old invoice IDs. Today you're in Codex, and the reason is buried in a transcript that Claude Code deletes after 30 days, if compaction hasn't squeezed it out first.
 
-RunRook keeps its own encrypted copy, on your Mac, of your Claude Code, Codex and OpenCode (preview) sessions: your prompts, the replies, commands, plans and errors. It never keeps the agent's thinking, and it removes anything that looks like a key or password. Search it yourself, hand it to another chat, or let an agent ask.
+RunRook keeps its own encrypted copy, on your Mac, of your Claude Code, Codex, OpenCode (preview) and Antigravity (preview) sessions: your prompts, the replies, commands, plans and errors. It never keeps the agent's thinking, and it removes anything that looks like a key or password. Search it yourself, hand it to another chat, or let an agent ask.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-context-dark.svg">
-  <img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-context-light.svg" width="100%" alt="Sessions from Claude Code, Codex and OpenCode go into RunRook, which keeps its own encrypted copy on your Mac. A connected agent that asks about earlier work is answered from that copy, even when another agent ran the session.">
+  <img src="https://raw.githubusercontent.com/Adineh55/RunRook/main/assets/diagram-context-light.svg" width="100%" alt="Sessions from Claude Code, Codex, OpenCode and Antigravity go into RunRook, which keeps its own encrypted copy on your Mac. A connected agent that asks about earlier work is answered from that copy, even when another agent ran the session.">
 </picture>
 <p align="center"><sub>Example sessions.</sub></p>
 
@@ -105,6 +105,8 @@ We measured agents answering questions from RunRook's history.
 | Codex, in the terminal, `codex exec`, the SDK and the app | Supported | Yes | Yes, some inferred | Yes |
 | Claude Agent SDK, Python and TypeScript | Supported | Yes, read-only | Yes | Yes |
 | OpenCode 2.x, desktop app and CLI | Preview | Yes | Yes | Yes <!-- feature: opencode --> |
+| Antigravity CLI (`agy`) | Preview | Yes | Questions only | Yes <!-- feature: antigravity --> |
+| Antigravity in the Gemini app | Preview | Yes | Questions only, while the app is open | Yes <!-- feature: antigravity-app --> |
 | Cursor and `cursor-agent` | Preview | Yes | Question cards only | No |
 | Pi | Preview | Status only | No | No |
 
@@ -208,7 +210,8 @@ The rest of this section is the detail, so you can check that promise: what RunR
 | --- | --- | --- | --- |
 | Update check | Every few hours, unless automatic update checks are off in Settings | GitHub, which hosts RunRook's releases | Nothing about you or your agents. GitHub sees the request, like any download |
 | Daily count | The first automatic update check of each day | GitHub | A download of a copy of the update feed, so Macs can be counted. No ID |
-| Plan limits | While Codex or Cursor is connected on this Mac; for Claude Code, when a session page's reading is old (at most every 15 minutes) | OpenAI, through your own Codex app; Cursor's servers, with your Cursor sign-in; Anthropic, through your own Claude Code | The same request those apps make for your own account. The Claude Code check is one small request that counts toward your usage |
+| Plan limits | While Codex or Cursor is connected. Claude Code checks when requested or when a session page shows an old reading (automatic checks at most once per 15 minutes) | OpenAI through Codex, Cursor through your Cursor sign-in, and Anthropic through Claude Code | Account usage requests. Claude Code sends the fixed prompt “Reply with the word ok.” to Haiku in an empty folder with tools and MCP disabled. This counts toward your usage |
+| Antigravity plan limits | When Antigravity limits are enabled in Sources and RunRook refreshes the reading | Google through your signed-in Antigravity CLI | `agy usage --json` asks for the account’s model quotas and reset times <!-- feature: antigravity --> |
 | Network port 47821 | On by default (**Settings › Access from other devices**). Open while another computer is linked, a viewer has access or an invite, a script sends events, and for 15 minutes after you open Computers, so a new computer can find this Mac. Turn it off there to keep RunRook to this Mac | Your local network | Encrypted with this Mac's own key. While computers are linked, a network announcement named only "RunRook" helps them find this Mac; this Mac's name appears only while you add a computer |
 | Linked computers | While linked | This Mac only, over the encrypted connection that trusts this Mac's key | Their sessions and status, and a session's story only when you open it |
 | Trusted network links (Pro) | Only with Pro, and only while you share with viewers on your network (a viewer has access or an invite is open) | RunRook's naming service (`names.runrook.app`, hosted on Cloudflare), which publishes the name in public DNS; Let's Encrypt, which issues the certificate; Cloudflare's public DNS (`cloudflare-dns.com`, over HTTPS), which this Mac asks whether its new names are published yet | A random ID for this Mac and its addresses on your local network (for example `192.168.1.20`), never its name or anything about your agents. Certificates are public, so the random ID appears in Certificate Transparency logs; the addresses don't. The certificate's key stays on this Mac. The names are removed when sharing stops <!-- feature: trusted-links --> |
