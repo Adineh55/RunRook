@@ -47,8 +47,9 @@ an explicit script if you need it.
 Each ordinary event call returns 0 after a local write, or 1 with one plain
 sentence explaining a fix. A wrapper whose initial event cannot be queued returns
 1 before starting the command. If its final event write fails, it prints the fix
-and preserves the child's exit code. Queue writes time out after 60 ms so an agent
-hook does not wait on a stalled filesystem. Calls take no network or database locks.
+and preserves the child's exit code. Queue writes from an agent hook time out after 60 ms so it
+does not wait on a stalled filesystem; `event run` waits up to 5 s for each of its two events, since a
+start or final event lost to a busy disk would leave the run looking unfinished. Calls take no network or database locks.
 A call takes about 10 to 20 ms (20 ms measured on a small Linux server). The first
 run of a newly installed binary can take longer while the operating system checks
 it. Atomic rename prevents readers seeing
